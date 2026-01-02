@@ -1,0 +1,7 @@
+{
+  "name": "Family Quest",
+  "description": "A gamified family management app with quests, rewards, and AI assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
